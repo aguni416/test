@@ -1,1 +1,4 @@
-print("Hello, GIt")
+def greet(name):
+    print(f"Hello, {name}!")
+
+greet("Git")
